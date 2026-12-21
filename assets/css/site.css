@@ -198,52 +198,52 @@ em,i{font-style:italic}
 
 
 /* =========================================================
-   Smoky Lavender × Dusty Pink
+   Rose Taupe × Ivory
    ========================================================= */
 
 :root {
-  --ink: #29283A;
-  --text: #444352;
-  --muted: #696779;
-  --faint: #918E9E;
+  --ink: #3D3033;
+  --text: #51474A;
+  --muted: #7B6E72;
+  --faint: #A69A9D;
 
-  --line: #E8E4ED;
-  --bg: #F5F2F8;
+  --line: #EAE3E0;
+  --bg: #F8F3F0;
   --card: #FFFFFF;
 
-  --navy: #565A75;
-  --navy-2: #626680;
-  --navy-3: #606582;
+  --navy: #80676C;
+  --navy-2: #93797D;
+  --navy-3: #85696E;
 
-  --accent: #96566F;
-  --accent-2: #DEC0CF;
-  --accent-soft: #F8EFF4;
+  --accent: #956E62;
+  --accent-2: #E5CDBD;
+  --accent-soft: #F5ECE6;
 
-  --dusty-pink: #B57E94;
-  --sidebar-end: #82849F;
-  --side-accent: #F7E5EE;
+  --rose-taupe: #80676C;
+  --ivory: #F5E9DF;
+  --sidebar-end: #AA8F91;
 }
 
 /* Sidebar */
 .sidebar {
   background: linear-gradient(
     165deg,
-    #565A75 0%,
-    #626680 60%,
-    #82849F 140%
+    #80676C 0%,
+    #93797D 60%,
+    #AA8F91 140%
   );
-  color: #F8F5FA;
+  color: #FBF6F2;
 }
 
 .page {
   box-shadow:
     0 0 0 1px var(--line),
-    0 20px 60px rgba(86, 90, 117, .08);
+    0 20px 60px rgba(128, 103, 108, .08);
 }
 
 /* Profile */
 .avatar {
-  border: 3px solid rgba(222, 192, 207, .9);
+  border: 3px solid #E5CDBD;
 }
 
 .name {
@@ -251,41 +251,41 @@ em,i{font-style:italic}
 }
 
 .name-ko {
-  color: var(--side-accent);
+  color: var(--ivory);
 }
 
 .affil,
 .edu-meta {
-  color: #F0ECF5;
+  color: #F5EAE6;
 }
 
 /* CV button */
 .btn-cv {
-  background: var(--dusty-pink);
-  color: #281E2B;
+  background: #D6B7A5;
+  color: #4D393D;
 }
 
 .btn-cv:hover {
-  background: var(--accent-2);
-  color: #281E2B;
+  background: var(--ivory);
+  color: #4D393D;
 }
 
 /* Contact */
 .contact i {
-  color: var(--side-accent);
+  color: var(--ivory);
 }
 
 .contact a {
-  color: #F8F5FA;
+  color: #FBF6F2;
 }
 
 .contact a:hover {
-  color: var(--side-accent);
+  color: #FFFFFF;
 }
 
 /* Navigation */
 .toc a {
-  color: #F3EFF6;
+  color: #F5EAE6;
 }
 
 .toc a:hover,
@@ -295,7 +295,7 @@ em,i{font-style:italic}
 }
 
 .side-label {
-  color: var(--side-accent);
+  color: var(--ivory);
 }
 
 /* Section headings */
@@ -305,9 +305,9 @@ em,i{font-style:italic}
 
 /* Research interest chips */
 .chips li {
-  background: #F8EFF4;
-  color: #834A66;
-  border: 1px solid #E6CFDC;
+  background: #F5ECE6;
+  color: #79584E;
+  border: 1px solid #E6D5CA;
 }
 
 /* Statistics */
@@ -315,7 +315,7 @@ em,i{font-style:italic}
   background: linear-gradient(
     180deg,
     #FFFFFF,
-    #FAF8FC
+    #FBF8F5
   );
 }
 
@@ -325,22 +325,22 @@ em,i{font-style:italic}
 
 /* Publications */
 .pub:hover {
-  background: #F7F4FA;
+  background: #FAF6F3;
 }
 
 .pub-num {
-  background: #F8EFF4;
-  color: #834A66;
+  background: #F5ECE6;
+  color: #79584E;
 }
 
 .tag-note {
-  background: #EFEDF6;
-  color: var(--navy-3);
+  background: #F1E9E9;
+  color: #795D63;
 }
 
 .search input:focus {
   border-color: var(--navy-3);
-  box-shadow: 0 0 0 3px rgba(96, 101, 130, .15);
+  box-shadow: 0 0 0 3px rgba(128, 103, 108, .15);
 }
 
 /* Teaching */
@@ -348,12 +348,12 @@ em,i{font-style:italic}
   background: linear-gradient(
     180deg,
     #FFFFFF,
-    #FBF5F8
+    #FBF5EF
   );
-  border-color: #E6CFDC;
+  border-color: #E6D5CA;
 }
 
 .terms li,
 .talk {
-  border-color: #F0EDF3;
+  border-color: #F0EAE6;
 }
