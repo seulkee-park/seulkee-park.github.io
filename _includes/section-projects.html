@@ -1,0 +1,15 @@
+{% assign pj = site.data.data.projects %}
+{% if pj %}
+<section class="section" id="projects">
+  <header class="section-head"><span class="eyebrow">Funding</span><h2>{{ pj.title }}</h2></header>
+  <div class="proj-list">
+    {% for p in pj.entries %}
+    <div class="proj">
+      <div class="proj-top"><span class="proj-role">{{ p.role }}</span><span class="proj-period">{{ p.period }}</span></div>
+      <div class="proj-program">{% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.program }}</a>{% else %}{{ p.program }}{% endif %}</div>
+      {% if p.title %}<div class="proj-title">{{ p.title }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

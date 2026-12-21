@@ -1,0 +1,16 @@
+{% if site.data.data.positions %}
+<section class="section" id="positions">
+  <header class="section-head"><span class="eyebrow">Career</span><h2>Academic Positions</h2></header>
+  <ol class="timeline">
+    {% for p in site.data.data.positions %}
+    <li>
+      <div class="tl-time">{{ p.time }}</div>
+      <div class="tl-body">
+        <div class="tl-role">{{ p.role }}</div>
+        <div class="tl-place">{{ p.place }}</div>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}

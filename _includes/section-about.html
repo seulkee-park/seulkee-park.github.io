@@ -1,0 +1,28 @@
+{% assign a = site.data.data.about %}
+{% if a %}
+<section class="section" id="about">
+  <header class="section-head"><span class="eyebrow">Profile</span><h2>{{ a.title }}</h2></header>
+  <div class="lead">{{ a.summary | markdownify }}</div>
+
+  {% if a.interests %}
+  <div class="sub-label">Research interests</div>
+  <ul class="chips">
+    {% for i in a.interests %}<li>{{ i }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if a.tools %}
+  <div class="sub-label">Tools &amp; methods</div>
+  <ul class="chips chips-plain">
+    {% for i in a.tools %}<li>{{ i }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
+  <div class="stats">
+    <div class="stat"><span class="stat-num">{{ site.data.data.publications.papers | size }}</span><span class="stat-label">Journal articles</span></div>
+    <div class="stat"><span class="stat-num">{{ site.data.data.proceedings.papers | size }}</span><span class="stat-label">Proceedings papers</span></div>
+    <div class="stat"><span class="stat-num">{{ site.data.data.presentations.talks | size }}</span><span class="stat-label">Presentations</span></div>
+    <div class="stat"><span class="stat-num">{{ site.data.data.projects.entries | size }}</span><span class="stat-label">Research projects</span></div>
+  </div>
+</section>
+{% endif %}

@@ -1,0 +1,25 @@
+{% assign iv = site.data.data.invited_talks %}
+{% if iv %}
+{% assign items = iv.talks %}
+<section class="section" id="invited">
+  <header class="section-head"><span class="eyebrow">Talks</span><h2>{{ iv.title }}</h2></header>
+  {% for t in items %}
+    {% assign prev_i = forloop.index0 | minus: 1 %}
+    {% assign prev = items[prev_i] %}
+    {% assign next = items[forloop.index] %}
+    {% if forloop.first or t.year != prev.year %}
+    <div class="year-group">
+      <div class="year-label">{{ t.year }}</div>
+      <ol class="talk-list">
+    {% endif %}
+        <li class="talk">
+          <div class="talk-title">{% if t.link %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}{% if t.note %} <span class="tag tag-note">{{ t.note }}</span>{% endif %}</div>
+          <div class="talk-event">{{ t.event }}{% if t.place %} · {{ t.place }}{% endif %}{% if t.date %} · {{ t.date }}{% endif %}</div>
+        </li>
+    {% if forloop.last or t.year != next.year %}
+      </ol>
+    </div>
+    {% endif %}
+  {% endfor %}
+</section>
+{% endif %}

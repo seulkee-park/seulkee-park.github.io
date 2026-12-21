@@ -1,0 +1,31 @@
+{% assign pr = site.data.data.presentations %}
+{% if pr %}
+{% assign items = pr.talks %}
+{% assign me = site.data.data.sidebar.name %}
+{% assign me_html = '<span class="me">' | append: me | append: '</span>' %}
+<section class="section" id="presentations">
+  <header class="section-head"><span class="eyebrow">Talks</span><h2>{{ pr.title }}</h2></header>
+  <div class="talks" data-show-first="{{ pr.show_first }}">
+  {% for t in items %}
+    {% assign prev_i = forloop.index0 | minus: 1 %}
+    {% assign prev = items[prev_i] %}
+    {% assign next = items[forloop.index] %}
+    {% if forloop.first or t.year != prev.year %}
+    <div class="year-group">
+      <div class="year-label">{{ t.year }}</div>
+      <ol class="talk-list">
+    {% endif %}
+        <li class="talk">
+          <div class="talk-title">{% if t.link %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}{% if t.note %} <span class="tag tag-note">{{ t.note }}</span>{% endif %}</div>
+          <div class="talk-authors">{{ t.authors | replace: me, me_html }}</div>
+          <div class="talk-event">{{ t.event }}{% if t.place %} · {{ t.place }}{% endif %}{% if t.date %} · {{ t.date }}{% endif %}</div>
+        </li>
+    {% if forloop.last or t.year != next.year %}
+      </ol>
+    </div>
+    {% endif %}
+  {% endfor %}
+  </div>
+  <button class="show-all" hidden>Show all presentations <i class="fas fa-chevron-down"></i></button>
+</section>
+{% endif %}

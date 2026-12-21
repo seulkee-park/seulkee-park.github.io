@@ -1,525 +1,615 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
+# =====================================================================
+#  Seulkee Park — Academic homepage data
+#  Edit this file to update the website. Keep the indentation (spaces).
+#  - Your name in author lists is shown in bold automatically.
+#  - Add * after a name to mark the corresponding author (e.g., Seulkee Park*).
+#  - topics: syntax, corpus, llm, education (space-separated; used by the filter buttons)
+#  - index: KCI, SSCI, A&HCI, SCIE, SCOPUS, ESCI (space-separated, e.g., "ESCI SCOPUS")
+#  - pdf: a PDF file uploaded to the repository (e.g., /2024-paper.pdf); doi: the DOI only (10.xxxx/...)
+# =====================================================================
 
 sidebar:
-    about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
-
-    # Profile information
     name: Seulkee Park
-    tagline: Ph.D. in English Linguistics
-    avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
-
-    # Sidebar links
+    korean_name: 박슬기
+    tagline: Academic Research Professor
+    affiliation: Department of English Linguistics and Literature
+    institution: Kyung Hee University, Korea
+    avatar: profile.png
     email: seulkeepark@khu.ac.kr
-    phone: 
-    website: 
-    linkedin: 
-    github: 
-    gitlab:
-    bitbucket:
-    twitter: '@seulkee_park'
-    stack-overflow: # Number/Username, e.g. 123456/alandoe
-    codewars:
-    goodreads: # Number-Username, e.g. 123456-alandoe
-    GoogleScholar: https://scholar.google.com/citations?hl=ko&authuser=1&user=iyz8wxQAAAAJ
+    twitter: "@seulkee_park"
+    GoogleScholar: https://scholar.google.com/citations?user=iyz8wxQAAAAJ
     ResearchGate: https://www.researchgate.net/profile/Seulkee-Park-2
-    pdf: 
 
+about:
+    title: About
+    summary: |
+        I am an Academic Research Professor in the Department of English Linguistics and Literature at Kyung Hee University in Seoul. My primary research interests lie in English syntax, discourse structure, and corpus linguistics, with a particular focus on elliptical constructions, including but not limited to stripping, nominal ellipsis, and fragmental structures such as sluicing.
+
+        Recently, my work has expanded to focus-sensitive coordination (e.g., <i>much less</i>, <i>let alone</i>) and to AI-integrated linguistic research that explores how Large Language Models (LLMs) can be integrated with corpus-based approaches to study Korean discourse and language pedagogy. I am also conducting an empirical investigation into AI–human intuition gaps in the interpretation of double negation in Korean, by integrating corpus data and acceptability judgments through LLM-based analysis.
     interests:
-      - item: Discourse Syntax
-        link:
+        - Discourse Syntax
+        - Construction Grammar
+        - Corpus Linguistics
+    tools:
+        - LaTeX
+        - SPSS
+        - R
+        - PCIbex Farm
 
-      - item: Construction Grammar
-        link:
+education:
+    - degree: PhD in English Linguistics
+      university: Kyung Hee University, Korea
+      time: "2022"
 
-      - item: Corpus Linguistics
-        link:
-        
-
-
-
-
-career-profile:
-    title: Seulkee Park
-    summary: I am an Academic Research Professor in the Department of English Linguistics and Literature at Kyung Hee University in Seoul. My primary research interests lie in English syntax, discourse structure, and corpus linguistics, with a particular focus on elliptical constructions, including but not limited to stripping, nominal ellipsis, and fragmental structures such as sluicing. Recently, my work has expanded to focus-sensitive coordination (e.g., much less, let alone) and to AI-integrated linguistic research that explores how Large Language Models (LLMs) can be integrated with corpus-based approaches to study Korean discourse and language pedagogy. I am also conducting an empirical investigation into AI-human intuition gaps in the interpretation of double negation in Korean, by integrating corpus data and acceptability judgments through LLM-based analysis.
+positions:
+    - role: Academic Research Professor
+      time: Jul 2025 – Present
+      place: Department of English Linguistics and Literature, Kyung Hee University
+    - role: Lecturer
+      time: Mar 2025 – Jun 2025
+      place: Department of English Language and Literature, Chung-Ang University
+    - role: Lecturer
+      time: Mar 2024 – Jun 2025
+      place: Department of English Linguistics and Literature, Kyung Hee University
+    - role: Lecturer
+      time: Sep 2024 – Feb 2025
+      place: College of General Education, Kookmin University
+    - role: Visiting Professor
+      time: Mar 2022 – Feb 2024
+      place: Institute for the Study of Language and Information (ISLI), Kyung Hee University
+    - role: Full-time Research Assistant (RA-Special)
+      time: 2014 – 2016
+      place: Institute for the Study of Language and Information (ISLI), Kyung Hee University
+    - role: Lecturer
+      time: 2014 – 2015
+      place: The Center for Continuing Education, Kyung Hee University
 
 publications:
-    title: Peer-reviewed publications
-    intro: |
-    
-    papers:  
+    title: Peer-reviewed Publications
+    filters:
+      - key: syntax
+        label: Syntax & Discourse
+      - key: corpus
+        label: Corpus Linguistics
+      - key: llm
+        label: Language Models
+      - key: education
+        label: Language Education
+    papers:
+      - year: In revision
+        title: Manuscript in revision
+        authors: Jong-Bok Kim, Yunseong Choi, Charmgil Hong, and Seulkee Park*
+        venue: Journal under review
+        details:
+        index: A&HCI
+        topics:
+        link:
 
-      - title: "In revision."
-        link: ""
-        authors: Kim, Jong-Bok, Yunseong Choi, Charmgil Hong, and <b class="term">Seulkee Park (Corresponding Author)</b> 
-        conference: "[A&HCI indexed]"
+      - year: 2026
+        title: "Interpretive ambiguity in the <i>an-eps</i> construction in Korean: An empirical study"
+        authors: Seulkee Park
+        venue: Studies in Linguistics
+        details: "81: 215–243"
+        index: KCI
+        doi: 10.17002/sil..81.202610.215
+        topics: syntax
+        link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13037287
 
-      - title: "2026. Interpretive Ambiguity in the <i>an-eps</i> Construction in Korean: An Empirical Study"
-        link: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13037287"
-        authors: <b class="term">Park, Seulkee</b> 
-        conference: "<i>Studies in Linguistics</i> (81): 215-243. <br> http://dx.doi.org/10.17002/sil..81.202610.215 [KCI indexed]"
+      - year: 2026
+        title: "English article use in large language models: Revisiting the Fluctuation Hypothesis"
+        authors: Okgi Kim and Seulkee Park*
+        venue: Korean Journal of Linguistics
+        details: 51(4)
+        index: SCOPUS
+        topics: llm
+        link:
 
-      - title: "2026. English Article Use in Large Language Models: Revisiting the Fluctuation Hypothesis"
-        link: ""
-        authors: Kim, Okgi and <b class="term">Seulkee Park (Corresponding Author)</b> 
-        conference: "<i>Korean Journal of Linguistics</i> 51(4). [Scopus indexed]"
+      - year: 2026
+        title: "Diachronic knowledge in large language models: The case of the English <i>how dare</i> construction"
+        authors: Okgi Kim and Seulkee Park*
+        venue: The Linguistic Association of Korea Journal
+        details: 34(4)
+        index: KCI
+        topics: llm corpus
+        link:
 
-      - title: "2026. Diachronic Knowledge in Large Language Models: The Case of the English <i>How Dare</i> Construction"
-        link: ""
-        authors: Kim, Okgi and <b class="term">Seulkee Park (Corresponding Author)</b> 
-        conference: "<i>The Linguistic Association of Korea Journal</i> 34(4). [KCI indexed]"
-          
-      - title: "2026. Large Language Models in Traditional Korean Medicine: Current applications and linguistic implications"
-        link: "http://isli.khu.ac.kr/journal/content/v43_S.php"
-        authors: Lee, Suji, Sejin Kim, Jong-In Kim, <b class="term">Seulkee Park (Corresponding Author)</b>, Jong-Bok Kim
-        conference: "<i>Linguistic Research</i> 43(Special Edition): 341-371. <br> https://doi.org/10.17250/khisli.43..202609.013 [ESCI and Scopus indexed]"
-        
-      - title: "2026. A pedagogical framework for AI-mediated interaction and feedback in Korean EFL contexts"
-        link: "https://scholar.kyobobook.co.kr/article/detail/4010072059790"
-        authors: <b class="term">Park, Seulkee</b> and Okgi Kim
-        conference: "<i>Studies in Humanities and Social Sciences</i> 69(2). <br> http://dx.doi.org/10.17939/hushss2026.69.2.010 [KCI indexed]"
-        
-      - title: "2025. Scaffolding with Generative AI in language classrooms: A critical thinking framework"
-        link: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12454581"
-        authors: <b class="term">Park, Seulkee</b> and Okgi Kim
-        conference: "<i>Studies in Linguistics</i> (77): 351-374. <br> http://dx.doi.org/10.17002/sil..77.202510.351 [KCI indexed]"
-        
-      - title: "2025. Parenthetical predicates in English <i>as</i>-clauses with absence of the subject: A corpus-based investigation"
-        link: "http://journal.kasell.or.kr/_common/do.php?a=full&b=12&bidx=3948&aidx=45796"
-        authors: <b class="term">Park, Seulkee</b> 
-        conference: "<i>Korean Journal of English Language and Linguistics</i> 25: 1009-1025.<br> https://doi.org/10.15738/kjell.25..202507.1009 [Scopus indexed]"
+      - year: 2026
+        title: "Large language models in traditional Korean medicine: Current applications and linguistic implications"
+        authors: Suji Lee, Sejin Kim, Jong-In Kim, Seulkee Park*, and Jong-Bok Kim
+        venue: Linguistic Research
+        details: "43(Special Edition): 341–371"
+        index: ESCI SCOPUS
+        doi: 10.17250/khisli.43..202609.013
+        topics: llm
+        link: http://isli.khu.ac.kr/journal/content/v43_S.php
 
-      - title: "2025. Fragmental patterns in <i>let alone</i> construction: A corpus-based investigation"
-        link: "http://journal.kasell.or.kr/_common/do.php?a=full&b=12&bidx=3948&aidx=44776"
-        authors: <b class="term">Park, Seulkee</b> and Jong-Bok Kim
-        conference: "<i>Korean Journal of English Language and Linguistics</i> 25: 516-537.<br> https://doi.org/10.15738/kjell.25..202504.516 [Scopus indexed]"
+      - year: 2026
+        title: A pedagogical framework for AI-mediated interaction and feedback in Korean EFL contexts
+        authors: Seulkee Park and Okgi Kim
+        venue: Studies in Humanities and Social Sciences
+        details: 69(2)
+        index: KCI
+        doi: 10.17939/hushss2026.69.2.010
+        topics: education
+        link: https://scholar.kyobobook.co.kr/article/detail/4010072059790
 
-      - title: "2025. On the island (in)sensitivity of in-situ wh-questions in Korean"
-        link: "http://jkals.or.kr/sub/sub0301.html?pageNm=article&journal=1&code=466964&issue=35568&Page=1&year=2025&searchType=author&searchValue="
-        authors: Kim, Okgi and <b class="term">Seulkee Park (Corresponding Author)</b>
-        conference: "<i>Journal of Linguistic Studies</i> 30(1): 49-74.<br> http://dx.doi.org/10.21291/jkals.2025.30.1.1 [KCI indexed]"
-   
-      - title: 2024. Contextual anaphora relations in English nominal ellipsis
-        link: "http://isli.khu.ac.kr/journal/content/v41_1.php"
-        authors: <b class="term">Park, Seulkee</b>, Jong-Bok Kim, and Eunjeong Oh
-        conference: "<i>Linguistic Research</i> 41(1): 65-90. <br> https://doi.org/10.17250/khisli.41.1.202403.003 [ESCI, Scopus indexed]" 
-   
-      - title: 2023. Concessive <i>although</i>-stripping and its theoretical implications
-        link: "http://isli.khu.ac.kr/journal/content/v40_2.php"
-        authors: <b class="term">Park, Seulkee</b> and Jong-Bok Kim
-        conference: "<i>Linguistic Research</i> 40(2): 245-270.<br> https://doi.org/10.17250/khisli.40.2.202306.004 [ESCI, Scopus indexed]" 
+      - year: 2025
+        title: "Scaffolding with generative AI in language classrooms: A critical thinking framework"
+        authors: Seulkee Park and Okgi Kim
+        venue: Studies in Linguistics
+        details: "77: 351–374"
+        index: KCI
+        doi: 10.17002/sil..77.202510.351
+        topics: education
+        link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12454581
 
-      - title: "2022. English <i>if (not)</i>-stripping constructions: A direct interpretation approach"
-        link: "http://journal.kasell.or.kr/_common/do.php?a=full&b=22&bidx=2835&aidx=34004"
-        authors: <b class="term">Park, Seulkee</b> and Jong-Bok Kim
-        conference: "<i>Korean Journal of English Language and Linguistics</i> 22: 821-845. https://doi.org/10.15738/kjell.22..202208.821 [Scopus indexed]"
-        
-      - title: "2021. Subjectless <i>as</i>-parenthetical constructions: A corpus-based approach"
-        link:  "http://www.korling.or.kr/ebook/view.php?vidx=97&num=1093"
-        authors: <b class="term">Park, Seulkee</b> and Jong-Bok Kim
-        conference: "<i>The Linguistic Association of Korea Journal</i> 29(4): 93-112. https://doi.org/10.24303/lakdoi.2021.29.4.93 [KCI indexed]"
-        
+      - year: 2025
+        title: "Parenthetical predicates in English <i>as</i>-clauses with absence of the subject: A corpus-based investigation"
+        authors: Seulkee Park
+        venue: Korean Journal of English Language and Linguistics
+        details: "25: 1009–1025"
+        index: SCOPUS
+        doi: 10.15738/kjell.25..202507.1009
+        topics: syntax corpus
+        link: http://journal.kasell.or.kr/_common/do.php?a=full&b=12&bidx=3948&aidx=45796
+
+      - year: 2025
+        title: "Fragmental patterns in <i>let alone</i> construction: A corpus-based investigation"
+        authors: Seulkee Park and Jong-Bok Kim
+        venue: Korean Journal of English Language and Linguistics
+        details: "25: 516–537"
+        index: SCOPUS
+        doi: 10.15738/kjell.25..202504.516
+        pdf: /2025-letalone-kasell-scopus.pdf
+        topics: syntax corpus
+        link: http://journal.kasell.or.kr/_common/do.php?a=full&b=12&bidx=3948&aidx=44776
+
+      - year: 2025
+        title: On the island (in)sensitivity of in-situ <i>wh</i>-questions in Korean
+        authors: Okgi Kim and Seulkee Park*
+        venue: Journal of Linguistic Studies
+        details: "30(1): 49–74"
+        index: KCI
+        doi: 10.21291/jkals.2025.30.1.1
+        pdf: /2025-wh-islands-jkals-kci.pdf
+        topics: syntax
+        link: http://jkals.or.kr/sub/sub0301.html?pageNm=article&journal=1&code=466964&issue=35568&Page=1&year=2025&searchType=author&searchValue=
+
+      - year: 2024
+        title: Contextual anaphora relations in English nominal ellipsis
+        authors: Seulkee Park, Jong-Bok Kim, and Eunjeong Oh
+        venue: Linguistic Research
+        details: "41(1): 65–90"
+        index: ESCI SCOPUS
+        doi: 10.17250/khisli.41.1.202403.003
+        pdf: /2024-nominal-ellipsis-lr-scopus.pdf
+        topics: syntax
+        link: http://isli.khu.ac.kr/journal/content/v41_1.php
+
+      - year: 2023
+        title: Concessive <i>although</i>-stripping and its theoretical implications
+        authors: Seulkee Park and Jong-Bok Kim
+        venue: Linguistic Research
+        details: "40(2): 245–270"
+        index: ESCI SCOPUS
+        doi: 10.17250/khisli.40.2.202306.004
+        pdf: /2023-although-stripping-lr-scopus.pdf
+        topics: syntax
+        link: http://isli.khu.ac.kr/journal/content/v40_2.php
+
+      - year: 2022
+        title: "English <i>if (not)</i>-stripping constructions: A direct interpretation approach"
+        authors: Seulkee Park and Jong-Bok Kim
+        venue: Korean Journal of English Language and Linguistics
+        details: "22: 821–845"
+        index: SCOPUS
+        doi: 10.15738/kjell.22..202208.821
+        pdf: /2022-if-not-stripping-kasell-scopus.pdf
+        topics: syntax
+        link: http://journal.kasell.or.kr/_common/do.php?a=full&b=22&bidx=2835&aidx=34004
+
+      - year: 2021
+        title: "Subjectless <i>as</i>-parenthetical constructions: A corpus-based approach"
+        authors: Seulkee Park and Jong-Bok Kim
+        venue: The Linguistic Association of Korea Journal
+        details: "29(4): 93–112"
+        index: KCI
+        doi: 10.24303/lakdoi.2021.29.4.93
+        pdf: /2021-as-parentheticals-lakj-kci.pdf
+        topics: syntax corpus
+        link: http://www.korling.or.kr/ebook/view.php?vidx=97&num=1093
 
 proceedings:
-    title: Proceedings
-    intro: |
-    
-    papers:  
-      - title: "2026. Analyzing Response Alignment and Negative Preference in Large Language Models for Negative Polarity Questions"
-        link: "https://www.kiise.or.kr/academy/main/main.fa"
-        authors: Yunseong Choe, <b class="term">Seulkee Park</b>, Jong-Bok Kim,  and Charmgil Hong
-        conference: "<i>The Proceedings of 2026 Korea Computer Congress</i>, 819-821. Korean Institute of Information Scientists and Engineers. "
-        
-      - title: "2026. Metaphor Span Extraction in Korean Informal Text: An Analysis of Prompting Strategies in Large Language Models"
-        link: "https://www.kiise.or.kr/academy/main/main.fa"
-        authors: Yunseong Choe, <b class="term">Park, Seulkee</b>, Jong-Bok Kim,  and Charmgil Hong
-        conference: "<i>The Proceedings of 2026 Korea Computer Congress</i>, 816-818. Korean Institute of Information Scientists and Engineers. "
-           
-      - title: "2025. Conceptual Metaphors in Food Reviews: LLM-Based Implications for Korean Discourse"
-        link: "http://isli.khu.ac.kr/paclic/pdfs/39/2025.PACLIC_39-1.81.pdf"
-        authors: Charmgil Hong, Jong-Bok Kim, <b class="term">Park, Seulkee</b> and Yunseong Choe
-        conference: "<i>The 39th Pacific Asia Conference on Language, Information and Computation (PACLIC 38)</i>, 838-840. [Scopus indexed]"
-           
-      - title: "2023. A discourse-based approach to concessive <i>although</i>-stripping in English"
-        link: "https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/5453"
-        authors: <b class="term">Park, Seulkee</b> and Jong-Bok Kim
-        conference: "<i>Proceedings of the Linguistic Society of America</i> 8(1): 5453. https://doi.org/10.3765/plsa.v8i1.5453"
-     
-      - title: "2021. Correlations between island (in)sensitivity and base positions of (non-)standard <i>wh</i>-in-situ"
-        link: "https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/5019"
-        authors: Kim, Okgi and <b class="term">Seulkee Park</b>
-        conference:  "<i>Proceedings of the Linguistic Society of America</i> 6(1): 806-814. https://doi.org/10.3765/plsa.v6i1.5019" 
-    
-dissertation:
-    title: Ph.D. Dissertation
-    intro: |
-
+    title: Conference Proceedings
     papers:
-        
-      - title: "Park, Seulkee. 2022. Subordinate stripping in English: A construction-based analysis. PhD Dissertation. Kyung Hee University, Seoul."
-        link: "https://khis-primo.hosted.exlibrisgroup.com/primo-explore/fulldisplay?docid=82KHU_ALMA21324903360004426&context=L&vid=82KHU&lang=ko_KR&search_scope=default_scope&adaptor=Local%20Search%20Engine&tab=default_tab&query=any,contains,Subordinate%20stripping%20in%20English:%20A%20construction-based%20analysis.&offset=0"
-        authors: 
-        conference:
-    
+      - year: 2026
+        title: Analyzing response alignment and negative preference in large language models for negative polarity questions
+        authors: Yunseong Choe, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        venue: Proceedings of the 2026 Korea Computer Congress (KCC 2026), Korean Institute of Information Scientists and Engineers
+        details: 819–821
+        link: https://www.kiise.or.kr/academy/main/main.fa
 
-    
+      - year: 2026
+        title: "Metaphor span extraction in Korean informal text: An analysis of prompting strategies in large language models"
+        authors: Yunseong Choe, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        venue: Proceedings of the 2026 Korea Computer Congress (KCC 2026), Korean Institute of Information Scientists and Engineers
+        details: 816–818
+        link: https://www.kiise.or.kr/academy/main/main.fa
+
+      - year: 2025
+        title: "Conceptual metaphors in food reviews: LLM-based implications for Korean discourse"
+        authors: Charmgil Hong, Jong-Bok Kim, Seulkee Park, and Yunseong Choe
+        venue: Proceedings of the 39th Pacific Asia Conference on Language, Information and Computation (PACLIC 39)
+        details: 838–840
+        index: SCOPUS
+        link: http://isli.khu.ac.kr/paclic/pdfs/39/2025.PACLIC_39-1.81.pdf
+
+      - year: 2023
+        title: A discourse-based approach to concessive <i>although</i>-stripping in English
+        authors: Seulkee Park and Jong-Bok Kim
+        venue: Proceedings of the Linguistic Society of America
+        details: "8(1): 5453"
+        doi: 10.3765/plsa.v8i1.5453
+        pdf: /2023-although-stripping-lsa-proceedings.pdf
+        link: https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/5453
+
+      - year: 2021
+        title: Correlations between island (in)sensitivity and base positions of (non-)standard <i>wh</i>-in-situ
+        authors: Okgi Kim and Seulkee Park
+        venue: Proceedings of the Linguistic Society of America
+        details: "6(1): 806–814"
+        doi: 10.3765/plsa.v6i1.5019
+        pdf: /2021-wh-islands-lsa-proceedings.pdf
+        link: https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/5019
+
+dissertation:
+    title: Doctoral Dissertation
+    papers:
+      - year: 2022
+        title: "Subordinate stripping in English: A construction-based analysis"
+        authors: Seulkee Park
+        venue: PhD dissertation, Kyung Hee University
+        details:
+        link: https://khis-primo.hosted.exlibrisgroup.com/primo-explore/fulldisplay?docid=82KHU_ALMA21324903360004426&context=L&vid=82KHU&lang=ko_KR&search_scope=default_scope&adaptor=Local%20Search%20Engine&tab=default_tab&query=any,contains,Subordinate%20stripping%20in%20English:%20A%20construction-based%20analysis.&offset=0
+
 presentations:
     title: Presentations
-    intro: |
+    show_first: 10   # number of talks shown before "Show all"
+    talks:
+      - year: 2026
+        title: "KoMoNLI: Evaluating Korean NLI models on monotonicity and negation"
+        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        event: The 40th Pacific Asia Conference on Language, Information and Computation (PACLIC 40), National Taiwan University
+        place: Taipei, Taiwan
+        date: Dec 10–12
+        link: https://paclic2026.github.io/index.html#home
+      - year: 2026
+        title: How language models judge metaphor in Korean restaurant reviews
+        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        event: The 36th Joint Workshop on Linguistics and Language Processing (JWLLP 36), National Taiwan University
+        place: Taipei, Taiwan
+        date: Dec 12
+        link: https://paclic2026.github.io/workshop.html
+      - year: 2026
+        title: Probing monotonic reasoning and negation processing in Korean natural language inference
+        authors: Yunseong Choi, Charmgil Hong, Jong-Bok Kim, and Seulkee Park
+        event: "Workshop on Empirical, Theoretical, and Experimental Investigations of Negation, Negative Polar Questions, and Negative Dependencies in German and Korean: Implications for Large Language Models, Goethe University Frankfurt"
+        place: Frankfurt, Germany
+        date: Oct 10
+        link: https://www.english-linguistics.de/2026/09/18/workshop-investigations-of-negation-negative-polar-questions-and-negative-dependencies-in-german-and-korean/
+      - year: 2026
+        title: 한국어 비정형 담화에서의 개념적 은유 판정에 대한 대규모 언어 모델 내부 분석
+        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        event: 제38회 한글 및 한국어 정보처리 학술대회, 윈덤 그랜드 부산
+        place: Busan, Korea
+        date: Oct 8
+        note: In Korean
+      - year: 2026
+        title: "Generative AI–human intuition gaps in Korean double negation: A big data-based empirical study"
+        authors: Seulkee Park
+        event: The 59th Annual Meeting of the Societas Linguistica Europaea (SLE 2026), Universität Osnabrück
+        place: Osnabrück, Germany
+        date: Aug 26–29
+        note: Best Poster Award (3rd Prize)
+        link: https://societaslinguistica.eu/award-winners-at-sle2026/
+      - year: 2026
+        title: "Korean medical metaphors: Corpus analysis and LLM modeling"
+        authors: Jong-Bok Kim, Seulkee Park, and Charmgil Hong
+        event: The 59th Annual Meeting of the Societas Linguistica Europaea (SLE 2026), Universität Osnabrück
+        place: Osnabrück, Germany
+        date: Aug 26–29
+        link: https://societaslinguistica.eu/sle2026/
+      - year: 2026
+        title: "Metaphor span extraction in Korean informal text: An analysis of prompting strategies in large language models"
+        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        event: Korea Computer Congress 2026 (KCC 2026), ICC Jeju
+        place: Jeju, Korea
+        date: Jun 24–26
+        link: https://www.kiise.or.kr/conference/kcc/2026/
+      - year: 2026
+        title: Analyzing response alignment and negative preference in large language models for negative polarity questions
+        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        event: Korea Computer Congress 2026 (KCC 2026), ICC Jeju
+        place: Jeju, Korea
+        date: Jun 24–26
+        link: https://www.kiise.or.kr/conference/kcc/2026/
+      - year: 2026
+        title: "Comparing AI and human intuition in Korean double negation: An empirical perspective"
+        authors: Seulkee Park
+        event: The 3rd East Asian Pragmatics Conference (EAPC 2026), Ajou University
+        place: Suwon, Korea
+        date: Jun 20–21
+        link: https://sites.google.com/view/eapc2026/home
+      - year: 2026
+        title: An empirical evaluation of prompting strategies for Korean metaphor extraction in restaurant reviews
+        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
+        event: The 35th Joint Workshop on Linguistics and Language Processing (JWLLP 35), Kyung Hee University
+        place: Seoul, Korea
+        date: Apr 18
+        link: https://isli-khu.github.io/jwllp35/program.html
+      - year: 2025
+        title: "Conceptual metaphors in food reviews: LLM-based implications for Korean discourse"
+        authors: Charmgil Hong, Jong-Bok Kim, Seulkee Park, and Yunseong Choe
+        event: The First Workshop on the Language of Food in Asia at PACLIC 39, Vietnam Institute for Advanced Study in Mathematics
+        place: Hanoi, Vietnam
+        date: Dec 5–7
+        link: https://vlsp.org.vn/paclic2025/
+      - year: 2025
+        title: "English <i>much less</i> construction: A corpus-based perspective"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 58th Annual Meeting of the Societas Linguistica Europaea (SLE 2025), Université Bordeaux Montaigne
+        place: Bordeaux, France
+        date: Aug 26–29
+        link: https://societaslinguistica.eu/sle2025/
+      - year: 2025
+        title: Focus-sensitive coordination in <i>much less</i> ellipsis
+        authors: Seulkee Park and Jong-Bok Kim
+        event: Summer Conference of the Korean Society for Language and Information (KSLI), Kyungpook National University
+        place: Daegu, Korea
+        date: Jun 14
+        link: https://www.ksli.or.kr/
+      - year: 2025
+        title: "Coordinated multiple sluicing in Korean: An experimental approach"
+        authors: Hee-Yeon Kim, Seulkee Park, and Jong-Bok Kim
+        event: The 19th Annual Workshop in General Linguistics (WIGL 19), University of Wisconsin–Madison
+        place: Madison, WI
+        date: Mar 14–15
+        link: https://langsci.wisc.edu/wigl-19/
+      - year: 2024
+        title: Elliptical constructions in sign languages
+        authors: Okgi Kim, Seulkee Park, and Jong-Bok Kim
+        event: Graduate Seminar on the Integration of Visual and Spoken Languages, Department of Applied Linguistics and Sign Languages, Chosun University
+        place: Gwangju, Korea
+        date: Dec 13
+        link: https://ice.chosun.ac.kr/grad/10580/subview.do
+      - year: 2024
+        title: "Contextual patterns of focus-sensitive coordination in <i>much less</i> construction: A corpus-based investigation"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The Western Conference on Linguistics (WECOL 2024), California State University, Fresno
+        place: Fresno, CA
+        date: Nov 16–17
+        link: https://wecol.weebly.com
+      - year: 2024
+        title: "Predicate patterns in <i>as</i>-parenthetical constructions with subject ellipsis: A corpus-based investigation"
+        authors: Seulkee Park
+        event: Fall Joint Conference of the Korean Generative Grammar Circle (KGGC) and the Korean Society for Language and Information (KSLI), Chung-Ang University
+        place: Seoul, Korea
+        date: Nov 9
+        link: https://www.ksli.or.kr/
+      - year: 2024
+        title: An experimental investigation of multiple <i>wh</i>-sluicing in Korean
+        authors: Hee-Yeon Kim, Seulkee Park, and Jong-Bok Kim
+        event: Research Workshop on Fragments in Seoul, Kyung Hee University
+        place: Seoul, Korea
+        date: Sep 7
+        link: https://khuisli.github.io/workshop-2024
+      - year: 2024
+        title: "Predicate patterns in <i>as</i>-parenthetical constructions with subject ellipsis: A corpus-based investigation"
+        authors: Seulkee Park
+        event: The 9th Symposium on Corpus Approaches to Lexicogrammar (LxGr 2024), Edge Hill University
+        place: Lancashire, UK
+        date: Jul 5–6
+        link: https://sites.edgehill.ac.uk/lxgr/lxgr2024/
+      - year: 2024
+        title: "Fragmental patterns in <i>let alone</i> construction: A corpus-based investigation"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: Fragments 2024 Research Seminar, Language Variation and Textual Categorisation (LVTC) Research Group, University of Vigo
+        place: Vigo, Spain
+        date: Jun 22
+        link: https://lvtc.uvigo.es/fragments2024
+      - year: 2024
+        title: "Understanding fragmental patterns in <i>let alone</i> construction: A corpus-based approach"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 45th International Computer Archive of Modern and Medieval English Conference (ICAME 45)
+        place: Vigo, Spain
+        date: Jun 18–22
+        link: https://icame45.webs.uvigo.es/
+      - year: 2024
+        title: "Multiple <i>wh</i>-sluicing in Korean: An experiment-based study"
+        authors: Hee-Yeon Kim and Seulkee Park
+        event: PNU Language and Information & KHU-ISLI Joint Research Seminar, Pusan National University
+        place: Busan, Korea
+        date: Apr 26
+        link: http://isli.khu.ac.kr/conf/Pusan.pdf
+      - year: 2023
+        title: Contextual anaphora information in English N′-ellipsis
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The Western Conference on Linguistics (WECOL 2023), California State University, Fresno
+        place: Fresno, CA
+        date: Nov 11–12
+        link: https://wecol.weebly.com
+      - year: 2023
+        title: Contextual anaphora relations in English N′-ellipsis
+        authors: Seulkee Park and Jong-Bok Kim
+        event: Arizona Linguistics Circle 17 (ALC 17), The University of Arizona
+        place: Tucson, AZ
+        date: Oct 27–28
+        link: https://sites.google.com/view/arizonalinguisticscircle17/home
+      - year: 2023
+        title: A corpus-based study of N-bar ellipsis construction in English
+        authors: Jihye Kim, Seulkee Park, and Jong-Bok Kim
+        event: The 24th Annual International Conference of the English Department (AICED-24), University of Bucharest
+        place: Bucharest, Romania
+        date: Jun 9–11
+        link: https://engleza.lls.unibuc.ro/conferinte/
+      - year: 2023
+        title: "Concessive <i>although</i>-stripping in English: A direct interpretation perspective"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 97th Annual Meeting of the Linguistic Society of America (LSA 2023)
+        place: Denver, CO
+        date: Jan 5–8
+        link: https://lsa.syncedtool.com/shares/file/Y0DbrxpvYNr/
+      - year: 2022
+        title: "English <i>although</i>-stripping constructions: A corpus-based investigation"
+        authors: Seulkee Park, Hee-Yeon Kim, and Jong-Bok Kim
+        event: Fall Joint Conference of the Korean Association for the Study of English Language and Linguistics (KASELL) and the Korean Association for Corpus Linguistics (KACL), Pusan National University
+        place: Busan, Korea
+        date: Oct 22
+        link: http://kasell.or.kr
+      - year: 2022
+        title: A direct interpretation approach to English <i>if</i> (<i>not</i>)-stripping construction
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 46th Annual Penn Linguistics Conference (PLC 46), University of Pennsylvania
+        place: Philadelphia, PA
+        date: Mar 18–20
+        link: https://www.ling.upenn.edu/Events/PLC/plc46/index.html
+      - year: 2022
+        title: "English <i>if</i> (<i>not</i>)-stripping construction: A direct interpretation perspective"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 14th Annual Meeting of the Illinois Language and Linguistics Society (ILLS 14), University of Illinois Urbana-Champaign
+        place: Urbana-Champaign, IL
+        date: Feb 25–26
+        link: https://ills.linguistics.illinois.edu
+      - year: 2021
+        title: "Subjectless <i>as</i>-parenthetical constructions in English: A corpus-based approach"
+        authors: Seulkee Park
+        event: Fall Young Scholar Symposium, The Linguistic Society of Korea
+        place: Seoul, Korea
+        date: Oct 21–22
+      - year: 2021
+        title: "Subjectless <i>as</i>-parenthetical constructions in English: A corpus-based approach"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 7th Annual Linguistics Conference at the University of Georgia (LCUGA 7)
+        place: Athens, GA
+        date: Oct 9–10
+        link: https://linguistics.uga.edu/lcuga-7
+      - year: 2021
+        title: Island sensitivity of (non-)standard <i>wh</i>-in-situ in Korean
+        authors: Okgi Kim and Seulkee Park
+        event: The 95th Annual Meeting of the Linguistic Society of America (LSA 95)
+        place: San Francisco, CA (online)
+        date: Jan 7–10
+        link: https://www.linguisticsociety.org/event/lsa-2021-annual-meeting
+      - year: 2017
+        title: "English <i>as</i>-parenthetical construction: A construction-based perspective"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: Linguistics Prague 2017, Charles University
+        place: Prague, Czech Republic
+        date: Apr 27–29
+        link: http://linguisticsprague.ff.cuni.cz
+      - year: 2016
+        title: "Mixed properties of English free relative clause: A construction-based perspective"
+        authors: Jiseon Baik, Seulkee Park, and Jong-Bok Kim
+        event: The 32nd Annual Northwest Linguistics Conference (NWLC 32), University of Washington
+        place: Seattle, WA
+        date: Apr 23–24
+        link: http://depts.washington.edu/uwnwlc/2016/
+      - year: 2014
+        title: A constructional account of the close apposition in English
+        authors: Seulkee Park and Jong-Bok Kim
+        event: Purdue Linguistics Association Symposium (PLA 9), Purdue University
+        place: West Lafayette, IN
+        date: Mar 28–29
+        link: https://web.ics.purdue.edu/~pla2006/symposium/2014/index.html
+      - year: 2013
+        title: "English <i>as</i>-parenthetical construction: Interactions between the lexicon and constructions"
+        authors: Seulkee Park, Nam-Geun Lee, and Jong-Bok Kim
+        event: Linguistic Association of the Southwest (LASSO 42) Preliminary Conference, The College of New Jersey and West Chester University of Pennsylvania
+        place: New Brunswick, NJ
+        date: Sep 26–28
+        link: https://drive.google.com/file/d/1dH8Zhexdb0MxO_9ZBOSstMme7PNVO0yG/view
+      - year: 2011
+        title: "English conditional inversion: A construction-based approach"
+        authors: Seulkee Park and Jong-Bok Kim
+        event: The 56th Annual Conference of the International Linguistic Association (ILA 56), Rutgers University
+        place: New Brunswick, NJ
+        date: Apr 15
+        link: https://drive.google.com/file/d/1bOEQYb5O58HBh9sDPYBOlI_YlkKP34IB/view
 
-    papers:   
-      - title: "2026. KoMoNLI: Evaluating Korean NLI Models on Monotonicity and Negation" 
-        link: "https://paclic2026.github.io/index.html#home"
-        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong 
-        conference: "The 40th Pacific Asia Conference on Language, Information and Computation (PACLIC 40). December 10-12. Taipei, Taiwan: National Taiwan University (NTU)."
-
-      - title: "2026. How Language Models Judge Metaphor in Korean Restaurant Reviews" 
-        link: "https://paclic2026.github.io/workshop.html"
-        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong 
-        conference: "The 36th Joint Workshop on Linguistics and Language Processing (JWLLP 36). December 12. Taipei, Taiwan: National Taiwan University (NTU)."
-
-      - title: "2026. Probing Monotonic Reasoning and Negation Processing in Korean Natural Language Inference" 
-        link: "https://www.english-linguistics.de/2026/09/18/workshop-investigations-of-negation-negative-polar-questions-and-negative-dependencies-in-german-and-korean/"
-        authors: Yunseong Choi, Charmgil Hong, Jong-Bok Kim, and Seulkee Park 
-        conference: "The Workshop of Empirical, Theoretical, and Experimental Investigations of Negation, Negative Polar Questions, and Negative Dependencies in
-German and Korean: Implications for Large Language Models. October 10. Frankfurt, Germany: Goethe University Frankfurt."
-
-      - title: "2026. 한국어 비정형 담화에서의 개념적 은유 판정에 대한 대규모 언어 모델 내부 분석" 
-        link: "https://paclic2026.github.io/workshop.html"
-        authors: Yunseong Choi, Seulkee Park, Jong-Bok Kim, and Charmgil Hong 
-        conference: "제38회 한글 및 한국어 정보처리 학술대회. October 8. 부산: 윈덤 그랜드 부산."
-
-      - title: "2026. Generative AI-Human intuition gaps in Korean double negation: A big data-based empirical study [Best Poster 3rd Prize]" 
-        link: "https://societaslinguistica.eu/award-winners-at-sle2026/"
-        authors: Park, Seulkee
-        conference: "The 59th Annual Meeting of the Societas Linguistica Europaea (SLE 58). August 26-29. Osnabrück, Germany: Universität Osnabrück."
-
-      - title: "2026. Korean Medical Metaphors: Corpus Analysis and LLM Modeling" 
-        link: "https://societaslinguistica.eu/sle2026/"
-        authors: Kim, Jong-Bok, Seulkee Park and Charmgil Hong
-        conference: "The 59th Annual Meeting of the Societas Linguistica Europaea (SLE 58). August 26-29. Osnabrück, Germany: Universität Osnabrück."
-
-      - title: "2026. Metaphor Span Extraction in Korean Informal Text: An Analysis of Prompting Strategies in Large Language Models" 
-        link: "https://www.kiise.or.kr/conference/kcc/2026/"
-        authors: Choi, Yunseong, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
-        conference: "Korea Computer Congress 2026 (KCC2026). June 24-26. Jeju, Korea: ICC JEJU"
-
-      - title: "2026. Analyzing Response Alignment and Negative Preference in Large Language Models for Negative Polarity Questions" 
-        link: "https://www.kiise.or.kr/conference/kcc/2026/"
-        authors: Choi, Yunseong, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
-        conference: "Korea Computer Congress 2026 (KCC2026). June 24-26. Jeju, Korea: ICC JEJU"
-
-      - title: "2026. Comparing AI and human intuition in Korean double negation: An empirical perspective " 
-        link: "https://sites.google.com/view/eapc2026/home?authuser=0"
-        authors: Park, Seulkee 
-        conference: "The 3rd East Asian Pragmatics Conference (EAPC2026). June 20-21. Suwon, South Korea: Ajou University."
-
-      - title: "2026. An empirical evaluation of prompting strategies for Korean metaphor extraction in restaurant reviews" 
-        link: "https://isli-khu.github.io/jwllp35/program.html"
-        authors: Choi, Yunseong, Seulkee Park, Jong-Bok Kim, and Charmgil Hong
-        conference: "The 35th Joint Workshop on Linguistics and Language Processing (JWLLP 35). April 18. Seoul, Korea: Kyung Hee University"
-
-      - title: "2025. Conceptual metaphors in food reviews: LLM-based implications for Korean discourse" 
-        link: "https://vlsp.org.vn/paclic2025/"
-        authors: Hong, Charmgil, Jong-Bok Kim, Seulkee Park, and Yunseong Choe
-        conference: "The First Workshop on The Language of Food in Asia at the 39th Pacific Asia Conference on Language, Information and Computation (PACLIC 39). December 5-7. Hanoi, Vietnam: Vietnam Institute for Advanced Study in Mathematics."
-
-      - title: "2025. English <i>much less</i> construction: A corpus-based perspective" 
-        link: "https://societaslinguistica.eu/sle2025/"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 58th Annual Meeting of the Societas Linguistica Europaea (SLE 58). August 26-29. Bordeaux, France: Université Bordeaux Montaigne."
-
-      - title: "2025. Focus-sensitive coordination in <i>much less</i> ellipsis" 
-        link: "https://www.ksli.or.kr/"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "2025 Summer Conference of Korean Society for Language and Information (KSLI). June 14. Daegu, Korea: Kyungpook National University."
-    
-      - title: "2025. Coordinated multiple sluicing in Korean: An experimental approach." 
-        link: "https://langsci.wisc.edu/wigl-19/"
-        authors: Kim, Hee-Yeon, Seulkee Park, and Jong-Bok Kim.
-        conference: "The 19th Annual Workshop in General Linguistics (WiGL 19). March 14-15. Madison, WI: University Wisconsin-Madison. "
-
-      - title: "2024. Elliptical constructions in sign languages." 
-        link: "https://ice.chosun.ac.kr/grad/10580/subview.do"
-        authors: Kim, Okgi, Seulkee Park, and Jong-Bok Kim.
-        conference: "2024 Chosun University Department of Applied Linguistics and Sign Languages - Graduate Seminar: Integration of Visual and Spoken Languages. December 13th. Gwangju, Korea: Chosun University. "
-
-      - title: "2024. Contextual patterns of focus-sensitive coordination in <i>much less</i> construction: A corpus-based investigation." 
-        link: "https://wecol.weebly.com"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "2024 The Western Conference on Linguistics (WECOL 2024). November 16-17. Fresno, CA: California State University, Fresno. "
-
-      - title: "2024. Predicate patterns in <i>as</i>-parenthetical constructions with subject ellipsis: A corpus-based investigation." 
-        link: "https://www.ksli.or.kr/"
-        authors: Park, Seulkee.
-        conference: "2024 Fall Joint Conference of the Korean Generative Grammar Circle (KGGC) and the Korean Society for Language and Information (KSLI). November 9. Seoul, Korea: Chung-Ang University. "
-
-      - title: "2024. An experimental investigation of multiple <i>wh</i>-sluicing in Korean." 
-        link: "https://khuisli.github.io/workshop-2024"
-        authors: Kim, Hee-Yeon, Seulkee Park, and Jong-Bok Kim.
-        conference: "2024 Research Workshop on Fragments in Seoul. September 7. Seoul, Korea: Kyung Hee University. "
-        
-      - title: "2024. Predicate patterns in <i>as</i>-parenthetical constructions with subject ellipsis: A corpus-based investigation." 
-        link: "https://sites.edgehill.ac.uk/lxgr/lxgr2024/"
-        authors: Park, Seulkee.
-        conference: "The 9th Symposium on Corpus Approaches to Lexicogrammar (LxGr2024). July 5-6. Lancashire, UK: Edge Hill University. "
-    
-      - title: "2024. Fragmental patterns in <i>let alone</i> construction: A corpus-based investigation." 
-        link: "https://lvtc.uvigo.es/fragments2024"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "Fragments 2024 Research Seminar: The Joint Workshops on Fragments hosted by the Language Variation and Textual Categorisation (LVTC) research group at the University of Vigo. June 22. University of Vigo, Spain. "
- 
-      - title: "2024. Understanding fragmental patterns in <i>let alone</i> construction: A corpus-based approach." 
-        link: "https://icame45.webs.uvigo.es/"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 45th International Computer Archive of Modern English Conference (ICAME 45). June 18-22. Vigo, Spain. "
-
-      - title: "2024. Multiple <i>wh</i>-sluicing in Korean: An experiment-based study." 
-        link: "http://isli.khu.ac.kr/conf/Pusan.pdf"
-        authors: Kim, Hee-Yeon and Seulkee Park.
-        conference: "2024 PNU Language and Information & KHU-ISLI Joint Research Seminar. April 26. Pusan, Korea: Pusan National University. "
-      
-      - title: "2023. Contextual anaphora information in English N′-ellipsis." 
-        link: "https://wecol.weebly.com"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "2023 The Western Conference on Linguistics (WECOL 2023). November 11-12. Fresno, CA: California State University, Fresno. "
-
-      - title: "2023. Contextual anaphora relations in English N′-ellipsis." 
-        link: "https://sites.google.com/view/arizonalinguisticscircle17/home?authuser=3"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "Arizona Linguistics Circle 17 (ALC 17). October 27-28. Tucson, AZ: The University of Arizona. "
-        
-      - title: "2023. A corpus-based study of N-bar ellipsis construction in English." 
-        link: "https://engleza.lls.unibuc.ro/conferinte/"
-        authors: Kim, Jihye, Seulkee Park, and Jong-Bok Kim.
-        conference: "The 24th Annual International Conference of the English Department (AICED-24). June 9-11. University of Bucharest, Romania. "
-           
-      - title: "2023. Concessive <i>although</i>-stripping in English: A direct interpretation perspective." 
-        link: "https://lsa.syncedtool.com/shares/file/Y0DbrxpvYNr/"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 98th Annual Meeting of 2023 Linguistic Society of America (LSA). January 5-8. Denver, CO. "
- 
-      - title: "2022. English <i>although</i>-stripping constructions: A corpus-based investigation." 
-        link: "http://kasell.or.kr"
-        authors: Park, Seulkee, Hee-Yeon Kim, and Jong-Bok Kim.
-        conference: "The 2022 Fall Joint Conference of Korean Association for the Study of English Language and Linguistics (KASELL) & Korean Association for Corpus Linguistics (KACL). October 22. Pusan, Korea: Pusan University. "
-        
-      - title: "2022. A Direct Interpretation approach to English <i>if</i> (<i>not</i>)-stripping construction." 
-        link: "https://www.ling.upenn.edu/Events/PLC/plc46/index.html"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 46th annual Penn Linguistics Conference (PLC46). March 18-20. Philadelphia, PA: University of Pennsylvania. "
-        
-      - title: "2022. English <i>if</i> (<i>not</i>)-stripping construction: A direct interpretation perspective." 
-        link: "https://ills.linguistics.illinois.edu"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 14th Annual Meeting of the Illinois Language and Linguistics Society (ILLS14). February 25-26. Urbana-Champaign, IL: University of Illinois Urbana-Champaign. "
-        
-      - title: "2021. Subjectless <i>as</i>-parenthetical constructions in English: A corpus-based approach." 
-        link: 
-        authors: Park, Seulkee.
-        conference: "The 2021 Fall LSK Young Scholar Symposium. The Linguistic Society of Korea. October 21-22. Seoul, Korea."
-
-      - title: "2021. Subjectless <i>as</i>-parenthetical constructions in English: A corpus-based approach."
-        link: "https://linguistics.uga.edu/lcuga-7"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 7th Annual Linguistics Conference at the University of Georgia (LCUGA7). October 9-10. Athens, GA: University of Georgia. "
-
-      - title: "2021. Island sensitivity of (non-)standard <i>wh</i>-in-situ in Korean."
-        link: "https://www.linguisticsociety.org/event/lsa-2021-annual-meeting"
-        authors: Kim, Okgi and Seulkee Park.
-        conference: "A paper presentation at the 95th Annual Meeting of the Linguistic Society of America (LSA95). January 7-10. San Francisco, CA. "
-      
-      - title: "2017. English <i>as</i>-parenthetical Construction: A construction-based perspective."
-        link: "http://linguisticsprague.ff.cuni.cz"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "Linguistics Prague 2017. April 27-29. Prague, Czech Republic: Charles University. "
-       
-      - title: "2016. Mixed properties of English free relative Clause: A construction-based perspective."
-        link: "http://depts.washington.edu/uwnwlc/2016/"
-        authors: Baik, Jiseon, Seulkee Park, and Jong-Bok Kim.
-        conference: "The 32nd Annual Northwest Linguistics Conference (NWLC32). April 23-24. Seattle, WA: University of Washington. "
-        
-      - title: "2014. A constructional account of the close apposition in English."
-        link: "https://web.ics.purdue.edu/~pla2006/symposium/2014/index.html"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "Purdue Linguistics Association (PLA9) Symposium. March 28-29. West Lafayette, IN: Purdue University. "
-        
-      - title: "2013. English <i>as</i>-parenthetical construction: Interactions between the lexicon and constructions."
-        link: "https://drive.google.com/file/d/1dH8Zhexdb0MxO_9ZBOSstMme7PNVO0yG/view"
-        authors: Park, Seulkee, Nam-Geun Lee, and Jong-Bok Kim.
-        conference: "Linguistic Association of the Southwest (LASSO42) XLII Preliminary Conference. September 26-28. New Brunswick, NJ: The College of New Jersey and West Chester University of Pennsylvania. "
-        
-      - title: "2011. English conditional inversion: A construction-based approach."
-        link: "https://drive.google.com/file/d/1bOEQYb5O58HBh9sDPYBOlI_YlkKP34IB/view"
-        authors: Park, Seulkee and Jong-Bok Kim.
-        conference: "The 56th Annual Conference of the International Linguistic Association (ILA56), New York. April 15. New Brunswick, NJ: Rutgers University. "
-          
-   
-experiences:
-            
-    - role: Academic Research Professor
-      time: July 2025 - Present
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-      
-    - role: Lecturer
-      time: Mar 2025 - Jun 2025
-      company: Department of English Language and Literature, Chung-Ang University, Seoul
-      details: |
-      
-    - role: Lecturer
-      time: Mar 2024 - Jun 2025
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-      
-    - role: Lecturer
-      time: Sep 2024 - Feb 2025
-      company: College of General Education, Kookmin University
-      details: |
-
-    - role: Visiting Professor 
-      time: Mar 2022 - Feb 2024
-      company: Institute for the Study of Language and Information (ISLI), Kyung Hee University, Seoul
-      details: |
-      
-    - role: Full-time Research Assistant (RA-Special)
-      time: 2014 - 2016
-      company: Institute for the Study of Language and Information (ISLI), Kyung Hee University, Seoul
-      details: |
-
-    - role: Lecturer
-      time: 2014 - 2015
-      company: The Center for Continuing Education, Kyung Hee University, Seoul
-      details: |
-   
 teaching:
-    - role: Fall 2026
-      time: 
-      company: Department of English Language and Literature, Kyung Hee University, Seoul
-      details: |
-            - Contrastive Analysis of English and Korean [Team Teaching]
-            - Prescriptive and Descriptive English Grammar [Team Teaching]
-            
-    - role: Spring 2026
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Big Data and English Learning (Introduction to Corpus Linguistics) 
-            - Understanding English Syntactic Phenomena [Team Teaching with Prof. Jong-Bok Kim]
-            - Contrasts between English and Korean [Team Teaching with Prof. Jong-Bok Kim]
-            
-    - role: Winter 2025
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Understanding English Syntactic Phenomena 
-            
-    - role: Fall 2025
-      time: 
-      company: Department of English Language and Literature, Kyung Hee University, Seoul
-      details: |
-            - Prescriptive and Descriptive English Grammar
-            - English Word Practice (English Morphology)
-    
-    - role: Spring 2025
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Foreign Language Acquisition
-            - Reading and Debating in English
-    
-    - role: Spring 2025
-      time: 
-      company: Department of English Language and Literature, Chung-Ang University, Seoul
-      details: |
-            - Introduction to English Linguistics
-            
-    - role: Fall 2024
-      time: 
-      company: Department of English Language and Literature, Kyung Hee University, Seoul
-      details: |
-            - Modern Grammar and Analysis of Constructions
-            - English Composition
-            - English Word Practice (Introduction to English Morphology)
-            
-    - role: Fall 2024
-      time: 
-      company: College of General Education, Kookmin University
-      details: |
-            - College English I (ABEEK)
-      
-    - role: Spring 2024
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Foreign Language Acquisition
-            - Reading and Debating in English 
-            - Understanding English Syntactic Phenomena [Team Teaching with Prof. Jong-Bok Kim]
-            - Big Data and English Learning (Corpus Linguistics) [Team Teaching with Dr. Okgi Kim]
-            
-    - role: Fall 2023
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - English Composition
-            - English Word Practice (Introduction to English Morphology)
-    - role: Spring 2023
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - Reading and Debating in English [Team Teaching with Prof. Jong-Bok Kim]
- 
-    - role: Fall 2022 
-      time: 
-      company: Department of English Linguistics and Literature, Kyung Hee University, Seoul
-      details: |
-            - English Composition
+    title: Teaching
+    institutions:
+      - name: Kyung Hee University
+        unit: Department of English Linguistics and Literature · Department of English Language and Literature
+        terms:
+          - term: Fall 2026
+            courses: [Contrastive Analysis of English and Korean (team teaching), Prescriptive and Descriptive English Grammar (team teaching)]
+          - term: Spring 2026
+            courses: [Big Data and English Learning (Introduction to Corpus Linguistics), Understanding English Syntactic Phenomena (team teaching with Prof. Jong-Bok Kim), Contrasts between English and Korean (team teaching with Prof. Jong-Bok Kim)]
+          - term: Winter 2025
+            courses: [Understanding English Syntactic Phenomena]
+          - term: Fall 2025
+            courses: [Prescriptive and Descriptive English Grammar, English Word Practice (English Morphology)]
+          - term: Spring 2025
+            courses: [Foreign Language Acquisition, Reading and Debating in English]
+          - term: Fall 2024
+            courses: [Modern Grammar and Analysis of Constructions, English Composition, English Word Practice (Introduction to English Morphology)]
+          - term: Spring 2024
+            courses: [Foreign Language Acquisition, Reading and Debating in English, Understanding English Syntactic Phenomena (team teaching with Prof. Jong-Bok Kim), Big Data and English Learning (Corpus Linguistics; team teaching with Dr. Okgi Kim)]
+          - term: Fall 2023
+            courses: [English Composition, English Word Practice (Introduction to English Morphology)]
+          - term: Spring 2023
+            courses: [Reading and Debating in English (team teaching with Prof. Jong-Bok Kim)]
+          - term: Fall 2022
+            courses: [English Composition]
+      - name: Chung-Ang University
+        unit: Department of English Language and Literature
+        terms:
+          - term: Spring 2025
+            courses: [Introduction to English Linguistics]
+      - name: Kookmin University
+        unit: College of General Education
+        terms:
+          - term: Fall 2024
+            courses: [College English I (ABEEK)]
 
 projects:
-    title: Projects
-    intro: |
- 
-    assignments:
-      - title: Jun 2025 - Present. Postdoctoral Researcher of ``[NRF] Global Humanities and Social Sciences Convergence Research Support Program''
+    title: Research Projects
+    entries:
+      - period: Jun 2025 – Present
+        role: Postdoctoral Researcher
+        program: NRF Global Humanities and Social Sciences Convergence Research Support Program
+        title: "LLM-based research on the communication systems in traditional Korean medicine (TKM): Linguistic perspectives and machine learning applications (PI: Jong-Bok Kim)"
         link: http://isli.khu.ac.kr/convergence/index.html
-        tagline:  "LLM-Based Research on the Communication Systems in Traditional Korean Medicine (TKM): Linguistic Perspectives and Machine Learning Applications [PI: Jong-Bok Kim]. National Research Foundation in Korea."
-      
-      - title: 2025-2027. Principal Investigator of "The 4th Hansae Yes24 Foundation Humanities Research Support Project"
+      - period: 2025 – 2027
+        role: Principal Investigator
+        program: The 4th Hansae Yes24 Foundation Humanities Research Support Project
+        title: "Conflicts between generative AI and native speaker intuition in Korean: An empirical study of double negation constructions"
         link: https://www.hansaeyes24foundation.com/business/index/humanities_scholarship
-        tagline:  "Conflicts Between Generative AI and Native Speaker Intuition in Korean: An Empirical Study of Double Negation Constructions. National Research Foundation in Korea."
-
-      - title: Sep 2025 - Aug 2026. Principal Investigator of ``[BK21 Khreative U+ SDGs (Sustainable Development Goals)] 2025 Research Project Support Program for Emerging Researchers''
+      - period: Sep 2025 – Aug 2026
+        role: Principal Investigator
+        program: BK21 Khreative U+ SDGs 2025 Research Project Support Program for Emerging Researchers
+        title: "Contextual patterns of focus-sensitive coordination constructions in English: A big data corpus approach"
         link: https://igkh.khu.ac.kr/03/07.php
-        tagline:  "Contextual Patterns of Focus-Sensitive Coordination Constructions in English: A Big Data Corpus Approach."
-      
-      - title: Oct 2024 - Present. Affiliated Member of ``LVTC (Language Variation and Textual Categorisation) Research Group'' in Spain
-        link: https://lvtc.uvigo.es/people/seulkeepark#
-        tagline: "Team Coordinator: Prof. Javier Pérez-Guerra (University of Vigo, Spain)"
+      - period: Oct 2024 – Present
+        role: Affiliated Member
+        program: Language Variation and Textual Categorisation (LVTC) Research Group, University of Vigo, Spain
+        title: "Team Coordinator: Prof. Javier Pérez-Guerra"
+        link: https://lvtc.uvigo.es/people/seulkeepark
+      - period: Jun 2024 – May 2025
+        role: Principal Investigator
+        program: NRF Academic Research Professors Program (Type B)
+        title: "Parenthetical predicates in <i>as</i>-clauses with absence of the subject in English: A corpus-based analysis"
+        link:
+      - period: Apr 2024 – Jun 2025
+        role: Co-investigator
+        program: NRF General Joint Research Program
+        title: "Response systems in natural languages: An empirical and experimental investigation (PI: Jong-Bok Kim)"
+        link:
+      - period: Oct 2023 – Sep 2024
+        role: Co-investigator
+        program: NRF Korea–Spain International Mobility Program
+        title: "Implications from big data for the language of response in Korean, Spanish, and English (PI: Jong-Bok Kim)"
+        link:
 
-      - title: Jun 2024 - May 2025. Principal Investigator of ``[NRF] Academic Research Professors Program (Type B)''
-        link: #
-        tagline:  "Parenthetical predicates in <i>as</i>-clauses with absence of the subject in English: A corpus-based analysis. National Research Foundation in Korea."
-
-      - title: Apr 2024 - Jun 2025. Co-investigator of ``[NRF] General Joint Research''
-        link: #
-        tagline:  "Response systems in natural languages: An empirical and experimental investigation [PI: Jong-Bok Kim]. National Research Foundation in Korea."
-
-      - title: Oct 2023 - Sep 2024. Co-investigator of ``[NRF] Korea-Spain International Mobility Program''
-        link: #
-        tagline: "Implications from big data for the language of response in Korean, Spanish, and English [PI: Jong-Bok Kim]. National Research Foundation in Korea."
-        
-
-
-skills:
-    title: Skills &amp; Proficiency
-
-    toolset:
-      - name: LaTeX
-        level: 98%
-      - name: SPSS, R, PCIbex Farm
-        level: 50%
-
-footer: >
-    Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+footer: "© 2026 Seulkee Park · Kyung Hee University"

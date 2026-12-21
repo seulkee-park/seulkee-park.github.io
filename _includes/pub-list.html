@@ -1,0 +1,35 @@
+{% assign items = include.papers %}
+{% assign me = site.data.data.sidebar.name %}
+{% assign me_html = '<span class="me">' | append: me | append: '</span>' %}
+<div class="pub-groups">
+{% for p in items %}
+  {% assign prev_i = forloop.index0 | minus: 1 %}
+  {% assign prev = items[prev_i] %}
+  {% assign next = items[forloop.index] %}
+  {% if forloop.first or p.year != prev.year %}
+  <div class="year-group">
+    <div class="year-label">{{ p.year }}</div>
+    <ol class="pub-list">
+  {% endif %}
+      <li class="pub" data-topics="{{ p.topics }}">
+        {% if include.numbered %}<span class="pub-num">{{ forloop.rindex }}</span>{% endif %}
+        <div class="pub-body">
+          <div class="pub-title">{% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+          <div class="pub-authors">{{ p.authors | replace: me, me_html | replace: "*", '<sup class="corr" title="Corresponding author">*</sup>' }}</div>
+          <div class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %} <span class="pub-details">{{ p.details }}</span>{% endif %}{% if p.index %}{% assign ixs = p.index | split: " " %} <span class="ix-group">{% for x in ixs %}<span class="ix ix-{{ x | downcase | remove: '&' }}">{{ x }}</span> {% endfor %}</span>{% endif %}</div>
+          {% if p.note or p.link or p.pdf or p.doi %}
+          <div class="pub-tags">
+            {% if p.note %}<span class="tag tag-note">{{ p.note }}</span>{% endif %}
+            {% if p.pdf %}<a class="tag tag-link" href="{{ site.baseurl }}{{ p.pdf }}" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>{% endif %}
+            {% if p.doi %}<a class="tag tag-link" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+            {% if p.link %}<a class="tag tag-link" href="{{ p.link }}" target="_blank" rel="noopener">View <i class="fas fa-external-link-alt"></i></a>{% endif %}
+          </div>
+          {% endif %}
+        </div>
+      </li>
+  {% if forloop.last or p.year != next.year %}
+    </ol>
+  </div>
+  {% endif %}
+{% endfor %}
+</div>

@@ -1,0 +1,22 @@
+{% assign tc = site.data.data.teaching %}
+{% if tc %}
+<section class="section" id="teaching">
+  <header class="section-head"><span class="eyebrow">Teaching</span><h2>{{ tc.title }}</h2></header>
+  <div class="inst-grid">
+    {% for inst in tc.institutions %}
+    <div class="inst-card">
+      <div class="inst-name">{{ inst.name }}</div>
+      <div class="inst-unit">{{ inst.unit }}</div>
+      <ul class="terms">
+        {% for term in inst.terms %}
+        <li>
+          <span class="term">{{ term.term }}</span>
+          <span class="courses">{{ term.courses | join: " · " }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
