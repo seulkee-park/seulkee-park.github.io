@@ -11,12 +11,6 @@
   </ul>
   {% endif %}
 
-  {% if a.tools %}
-  <div class="sub-label">Tools &amp; methods</div>
-  <ul class="chips chips-plain">
-    {% for i in a.tools %}<li>{{ i }}</li>{% endfor %}
-  </ul>
-  {% endif %}
 
   <div class="stats">
     <div class="stat"><span class="stat-num">{{ site.data.data.publications.papers | size }}</span><span class="stat-label">Journal articles</span></div>
