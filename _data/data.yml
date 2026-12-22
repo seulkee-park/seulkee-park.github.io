@@ -80,7 +80,7 @@ publications:
         title: Manuscript under 2nd review
         authors: Jong-Bok Kim, Yunseong Choi, Charmgil Hong, and Seulkee Park*
         venue: Lingua
-        details:
+        details: llm 
         index: A&HCI
         topics:
         link:
@@ -92,7 +92,7 @@ publications:
         details: "81: 215–243"
         index: KCI
         doi: 10.17002/sil..81.202610.215
-        topics: syntax
+        topics: llm syntax
         link: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE13037287
 
       - year: 2026
@@ -101,7 +101,7 @@ publications:
         venue: Korean Journal of Linguistics
         details: 51(4)
         index: SCOPUS
-        topics: llm
+        topics: llm syntax
         link:
 
       - year: 2026
@@ -183,7 +183,7 @@ publications:
         index: ESCI SCOPUS
         doi: 10.17250/khisli.41.1.202403.003
         pdf: /2024-nominal-ellipsis-lr-scopus.pdf
-        topics: syntax
+        topics: syntax corpus
         link: http://isli.khu.ac.kr/journal/content/v41_1.php
 
       - year: 2023
@@ -194,7 +194,7 @@ publications:
         index: ESCI SCOPUS
         doi: 10.17250/khisli.40.2.202306.004
         pdf: /2023-although-stripping-lr-scopus.pdf
-        topics: syntax
+        topics: syntax corpus
         link: http://isli.khu.ac.kr/journal/content/v40_2.php
 
       - year: 2022
@@ -205,7 +205,7 @@ publications:
         index: SCOPUS
         doi: 10.15738/kjell.22..202208.821
         pdf: /2022-if-not-stripping-kasell-scopus.pdf
-        topics: syntax
+        topics: syntax corpus
         link: http://journal.kasell.or.kr/_common/do.php?a=full&b=22&bidx=2835&aidx=34004
 
       - year: 2021
