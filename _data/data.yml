@@ -109,8 +109,9 @@ publications:
         title: "Diachronic knowledge in large language models: The case of the English <i>how dare</i> construction"
         authors: Okgi Kim and Seulkee Park*
         venue: The Linguistic Association of Korea Journal
-        details: 34(4)
+        details: "34(4): 177-203"
         index: KCI
+        doi: 10.24303/lakdoi.2026.34.4.177
         topics: llm corpus
         link:
 
