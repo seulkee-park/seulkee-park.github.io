@@ -357,3 +357,26 @@ em,i{font-style:italic}
 .talk {
   border-color: #F0EAE6;
 }
+
+/* ---------- Publication summary ---------- */
+
+.pub-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 16px;
+}
+
+.pub-summary-item {
+  background: #F5EFEC;
+  color: #896B70;
+  border-radius: 5px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.pub-summary-item strong {
+  font-weight: 700;
+}
