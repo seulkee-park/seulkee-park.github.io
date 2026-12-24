@@ -364,15 +364,18 @@ em,i{font-style:italic}
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin: 0 0 16px;
+  margin: -10px 0 18px;
 }
+
 .pub-summary-item {
+  display: inline-flex;
+  align-items: center;
   background: #F5EFEC;
   color: #896B70;
-  border-radius: 5px;
-  padding: 4px 9px;
+  border: none;
+  border-radius: 4px;
+  padding: 3px 8px;
   font-size: 12px;
   font-weight: 500;
   line-height: 1.4;
 }
-.pub-summary-item strong { font-weight: 700; }
