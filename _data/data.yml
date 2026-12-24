@@ -77,8 +77,8 @@ publications:
         label: Language Education
         
     papers:
-      - year: To appear
-        title: Accepted
+      - year: Accepted
+        title: "Conceptual metaphors in Korean restaurant-reviews: An LLM-based analysis"
         authors: Jong-Bok Kim, Yunseong Choi, Charmgil Hong, and Seulkee Park*
         venue: Lingua
         details: 
