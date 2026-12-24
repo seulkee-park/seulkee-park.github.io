@@ -1,5 +1,5 @@
 /* =========================================================
-   Okgi Kim — academic homepage
+   Okgi Kim â€” academic homepage
    ========================================================= */
 :root{
   --ink:#1a2230; --text:#384150; --muted:#6b7483; --faint:#9aa3b1;
@@ -198,7 +198,7 @@ em,i{font-style:italic}
 
 
 /* =========================================================
-   Rose Taupe × Ivory
+   Rose Taupe Ã— Ivory
    ========================================================= */
 
 :root {
@@ -358,15 +358,14 @@ em,i{font-style:italic}
   border-color: #F0EAE6;
 }
 
-/* ---------- Publication summary ---------- */
 
+/* ---------- Publication summary ---------- */
 .pub-summary {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin: 10px 0 16px;
+  margin: 0 0 16px;
 }
-
 .pub-summary-item {
   background: #F5EFEC;
   color: #896B70;
@@ -376,7 +375,4 @@ em,i{font-style:italic}
   font-weight: 500;
   line-height: 1.4;
 }
-
-.pub-summary-item strong {
-  font-weight: 700;
-}
+.pub-summary-item strong { font-weight: 700; }
