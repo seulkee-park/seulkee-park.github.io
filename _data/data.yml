@@ -81,9 +81,9 @@ publications:
         title: Accepted
         authors: Jong-Bok Kim, Yunseong Choi, Charmgil Hong, and Seulkee Park*
         venue: Lingua
-        details: llm 
+        details: 
         index: A&HCI
-        topics:
+        topics: llm 
         link:
 
       - year: 2026
