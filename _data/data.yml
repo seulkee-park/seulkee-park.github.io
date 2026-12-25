@@ -306,14 +306,14 @@ presentations:
         event: 제38회 한글 및 한국어 정보처리 학술대회, 윈덤 그랜드 부산
         place: Busan, Korea
         date: Oct 8
-        note: In Korean
+        note: Best Presentation Award 
       - year: 2026
         title: "Generative AI–human intuition gaps in Korean double negation: A big data-based empirical study"
         authors: Seulkee Park
         event: The 59th Annual Meeting of the Societas Linguistica Europaea (SLE 2026), Universität Osnabrück
         place: Osnabrück, Germany
         date: Aug 26–29
-        note: Best Poster Award (3rd Prize)
+        note: Best Poster Award 
         link: https://societaslinguistica.eu/award-winners-at-sle2026/
       - year: 2026
         title: "Korean medical metaphors: Corpus analysis and LLM modeling"
